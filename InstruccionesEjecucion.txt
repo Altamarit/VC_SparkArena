@@ -1,0 +1,8 @@
+cd "/Users/alex/Library/CloudStorage/GoogleDrive-alex.tamarit.b@gmail.com/My Drive/11.IA related/07.APPS/02.SparkArena/sparkarena"
+
+npx prisma generate
+npx prisma db push
+npm run db:seed
+npm run dev
+
+http://localhost:3000
